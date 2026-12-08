@@ -67,7 +67,7 @@ InsightPilot/
 ## Run it yourself
 1. Download the dataset from Kaggle and put the CSV files in `data/raw`.
 2. Install packages: `pip install -r requirements.txt`
-3. Run the notebooks scripts in order (01 to 04) to clean the data and load it into a MySQL database named `insightpilot`.
+3. 3. Run the scripts in the `notebooks` folder in order (01 to 04) to clean the data and load it into a MySQL database named `insightpilot`.
 4. Create a read-only MySQL user:
    ```sql
    CREATE USER 'insightpilot_ro'@'localhost' IDENTIFIED BY 'your_password';
