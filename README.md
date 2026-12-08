@@ -9,7 +9,7 @@ InsightPilot turns a raw e-commerce dataset into answers. It cleans the data, st
 - **Revenue grew steadily** from Jan 2017 and peaked in **Nov 2017** (the Black Friday month), then stayed around R$ 0.8M to 1.0M a month through Aug 2018.
 - **Top states:** SP (R$ 5.07M), RJ (R$ 1.76M) and MG (R$ 1.55M) lead by revenue.
 - **Top categories:** health_beauty, watches_gifts and bed_bath_table.
-- **Late deliveries:** 6.77% of orders arrive after the estimated date. Alagoas (AL) is the worst state at about 21%.
+- **Late deliveries:** 6.77% of orders arrive after the estimated date. Alagoas (AL) has the highest late rate at about 21%, but it has fewer than 500 orders. Among states with at least 500 orders, Maranhao (MA) is the worst at 17.4%.
 - **Late delivery hurts reviews:** the average review score is **4.29 for on-time orders but only 2.27 for late orders**.
 
 ## Screenshots
